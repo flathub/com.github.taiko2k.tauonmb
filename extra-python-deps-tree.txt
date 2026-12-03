@@ -32,4 +32,6 @@ Updating python3-modules.json:
 	jxlpy \
 	tidalapi \
 	pychromecast \
+	watchdog \
+	janome \
     -o python3-modules
