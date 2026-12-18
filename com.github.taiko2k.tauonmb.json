@@ -109,7 +109,7 @@
                     "type": "git",
                     "url": "https://github.com/Taiko2k/Tauon.git",
                     "tag": "v15.1.1",
-                    "commit": "f1969d0fd55aafcbe22084e04f0b64272522e9f8",
+                    "commit": "bdbaacec69cd84ea3ccf5ffc20120e53ea80e9d9",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
